@@ -9,12 +9,12 @@ This is a solution to the [Profile card component challenge on Frontend Mentor](
 
 
 ## Overview
-    This is a newbie challenge and point of this challenge is working with flexbox,margin and seting right position for items.
+This is a newbie challenge and point of this challenge is working with flexbox,margin and seting right position for items.
 
-    ### Links
-    This site is currently deployed and you can visit it. remember this is a challnge website not a real one.
+### Links
+This site is currently deployed and you can visit it. remember this is a challnge website not a real one.
 
-    - Live Site URL: [Add live site URL here](https://armin9660.github.io/profile-card-component/)
+- Live Site URL: [Add live site URL here](https://armin9660.github.io/profile-card-component/)
 
 ### Built with
 
